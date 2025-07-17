@@ -15,7 +15,7 @@
 }
 
 .cajageneral{
-    margin: 40px auto;
+    margin: 1cm auto;
     max-width: 1000px;
     border: 2px solid;
     padding: 5px;
@@ -64,7 +64,7 @@ p {
     box-shadow: 2px 0px 20px var(--amarillo);
 }
 
-.tarjeta--parrafo {
+.tarjeta__parrafo {
     text-align: justify;
     color: var(--marron);
     font-size: 20px;
@@ -72,24 +72,24 @@ p {
     font-weight: 900;
 }
 
-.tarjeta__nav {
+.card__nav {
     background-color: var(--verde);
     position: relative;
     padding: 3px 0;
 }
 
-.tarjeta__nav a{
+.card__nav a{
     padding: 10px 15px;
     color: var(--naranja);
     font-weight: 600;
 }
 
-.tarjeta__nav--login{
+.card__nav__login{
     position: absolute;
     right: 4.2cm;
     top: -0.2cm;
 }
-.tarjeta__nav--register {
+.card__nav__register {
     position: absolute;
     right: 0.8cm;
     top: -0.2cm;
@@ -115,7 +115,7 @@ p {
 }
 
 .cajaform__input {
-    width: 5cm;
+    width: 100%;
     padding: 5px;
     font-size: 10px;
     margin-bottom: 4px;
@@ -143,15 +143,17 @@ p {
 
 .cajaform__legend {
     color: var(--verde);
+    text-align: left;
+    font-size: 20px;
 }
 
 .cajaform--dos {
-    display: inline-block;
-    text-align: center;
+    display: block;
     align-content: center;
     align-items: center;
-    margin: 4.6cm 5px;
-    height: 8.9cm;
+    height: auto;
+    top: 8.4cm;
+    left: 10.6cm;
 }
 
 .catalogo {
@@ -162,6 +164,7 @@ p {
     position: relative;
     top: 0.4cm;
     text-align: center;
+    padding-bottom: 1cm;
 }
 
 .catalogo__cajaproducto {
@@ -177,6 +180,7 @@ p {
     color: var(--amarillo);
     text-align: center;
     font-weight: bolder;
+    padding-bottom: 1cm;
 }
 
 .catalogo__nombrefrutas {
