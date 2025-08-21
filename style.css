@@ -14,20 +14,21 @@
     --negro: black;
 }
 
-.cajageneral{
+.cajageneral {
     margin: 1cm auto;
-    max-width: 1000px;
+    width: 1000px;
     border: 2px solid;
     padding: 5px;
     background-color: var(--negro);
     box-shadow: 0px 3px 30px 10px black;
-    position: relative;
-    overflow: hidden;
+    display: flex;
+    flex-wrap: wrap;             
+    justify-content: center;
+    gap: 2rem;
 }
-
 h1 {
     text-align: center;
-    font-size:60px;
+    font-size:40px;
     font-weight: bolder;
     color: var(--naranja);
     text-shadow: 0px 2px 5px var(--naranja)
@@ -35,28 +36,28 @@ h1 {
 
 p {
     color: var(--naranja);
-    text-align: center;
-    margin: 0px 0px 5px 0px;
+    font-size: 20px;
+   
 }
 
 .tarjeta {
-    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     border: 2px solid;
-    max-width: 40%;
+    max-width: 800px;
     padding: 5px;
     padding-top: 10px;
     background: linear-gradient(to bottom, transparent, var(--amarillo) 70%);
-    display: inline-block;
+
 }
 
 .tarjeta__img {
+    width: 50%;
     margin: 0 auto;
-    width: 80%;
-    margin-left: 0.9cm;
-    height: auto;
     border-radius: 50%;
     box-shadow: 0 2px 20px #000;
-    transition: transform 0.5s ease;
+    transition: transform 0.7s ease;
 }
 
 .tarjeta__img:hover {
@@ -65,122 +66,134 @@ p {
 }
 
 .tarjeta__parrafo {
-    text-align: justify;
+    text-align: center;
     color: var(--marron);
     font-size: 20px;
-    padding-top: 5px;
+    padding-top: 50px;
     font-weight: 900;
 }
 
 .card__nav {
     background-color: var(--verde);
-    position: relative;
-    padding: 3px 0;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-bottom: 1rem;
 }
 
 .card__nav a{
     padding: 10px 15px;
     color: var(--naranja);
     font-weight: 600;
+    border-radius: 10px;
 }
 
-.card__nav__login{
-    position: absolute;
-    right: 4.2cm;
-    top: -0.2cm;
-}
-.card__nav__register {
-    position: absolute;
-    right: 0.8cm;
-    top: -0.2cm;
-}
 
-.cajaform {
-    width: auto;
-    height: auto;
-    margin: 0 5px;
-    display: inline-block;
+.cajaform{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 26%;
+    max-width: 300px;
+    max-height: 260px;
     background-color: var(--amarillo);
-    position: absolute;
-    top: 3.7cm;
-    padding: 5px;
+    border-radius: 10px;
+    box-sizing: border-box;
 }
+.cajaform_cajaform--dos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 25%;
+    max-height: 400px;
+    background-color: var(--amarillo);
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
 
 .cajaform__label {
     color: var(--marron);
     font-weight: 600;
-    margin: 1px;
-    margin-right: 0;
-    display: block;
+    margin-bottom: 3px;
 }
 
 .cajaform__input {
-    width: 100%;
-    padding: 5px;
-    font-size: 10px;
+     width: 100%;
+    padding: 7px 10px;
+    font-size: 15px;
     margin-bottom: 4px;
     display: block;
     border: 1px solid var(--marron);
+    border-radius: 6px;
+    box-sizing: border-box;
 }
 
 .cajaform__button {
-    width: 2cm;
-    margin: auto 2cm auto 2cm;
-    padding: 5px 5px 5px 10px;
-    border-radius: 30px;
+    width: 90%;
+    margin: 16px auto 6px auto;
+    padding: 9px 0;
+    border-radius: 20px;
     color: var(--marron);
     border: 2px solid var(--marron);
     background-color: transparent;
     text-shadow: 0px 2px 15px var(--marron);
     cursor: pointer;
+    display: block;
+    font-size: 1rem;
 }
 
 .cajaform__fieldset {
-    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 25px 6px;
     border: 2px solid var(--verde);
-    font-weight: 800;
+    box-sizing: border-box;
+    border-radius: 9px;
+
+
 }
 
 .cajaform__legend {
     color: var(--verde);
-    text-align: left;
+    text-align: center;
     font-size: 20px;
 }
 
-.cajaform--dos {
-    display: block;
-    align-content: center;
-    align-items: center;
-    height: auto;
-    top: 8.4cm;
-    left: 10.6cm;
-}
-
 .catalogo {
-    width: 33.5%;
-    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 60rem;
+    padding: 1rem 1rem;
     background: linear-gradient(transparent 5%, yellow 60%);
-    float: right;
-    position: relative;
-    top: 0.4cm;
-    text-align: center;
-    padding-bottom: 1cm;
+    border-radius: 10px;
 }
-
+.catalogo__productos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+}
 .catalogo__cajaproducto {
-    background-color: var(--negro);    height: auto;
-    display: inline-block;
-    width: 4cm;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--negro);
+    width: 90%;
     border-radius: 40px;
-    margin: 5px 5px 5px 5px;
-    padding: 5px;
+    margin: 0.5rem 0;
+    padding: 1rem;
 }
-
 .catalogo__title {
     color: var(--amarillo);
     text-align: center;
     font-weight: bolder;
-    padding-bottom: 1cm;
+    font-size: 2rem;
+    margin-bottom: 1rem;
 }
 
 .catalogo__nombrefrutas {
@@ -201,3 +214,4 @@ p {
 .catalogo__precio {
     color: var(--naranja);
 }
+
